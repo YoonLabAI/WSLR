@@ -1,0 +1,25 @@
+# Ignore unlisted files, including local images, outputs and notebook copies.
+# Review changes to tracked files, especially notebook outputs, before sharing.
+*
+!/examples/
+!/tests/
+!/wslr/
+!/.gitignore
+!/LICENSE_PENDING.md
+!/README.md
+!/START_HERE.ipynb
+!/examples/__init__.py
+!/examples/make_synthetic_images.py
+!/examples/regions.csv
+!/examples/synthetic_medians.csv
+!/pyproject.toml
+!/tests/test_cli.py
+!/tests/test_core.py
+!/tests/test_images.py
+!/tests/test_standalone.py
+!/wslr/__init__.py
+!/wslr/__main__.py
+!/wslr/cli.py
+!/wslr/core.py
+!/wslr/images.py
+!/wslr/panels.py
